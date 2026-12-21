@@ -68,9 +68,9 @@ Pure flat 2D hand-drawn cartoon animation strictly matching the clean flat cel-c
 ## 2. v4.1 角色速查锚点词 & 嗓音锚点
 
 - **Tato（日常态，召唤 `@Tato`）**：
-  `Tato (the chubby flat warm light-brown creature with a white five-petal flower on its upper-left head, a purple five-petal flower on its upper-right head, opaque off-white round glasses hiding its eyes, two flat pink || blush lines, and no nose)`
+  `Tato (the chubby flat warm light-brown creature with a white five-petal flower on the upper-left of its head and a purple five-petal flower on the upper-right as seen from the front, opaque off-white round glasses hiding its eyes, two flat pink || blush lines, and no nose)`
 - **Tato（哭脸露眼态，拖入 `tato-cry.jpg`）**：
-  `Tato (the chubby flat light-brown creature with left-white and right-purple flowers, huge watery dark-brown eyes with white bubble highlights clearly visible inside its round glasses lenses, teardrops, || blush lines, and no nose)`
+  `Tato (the chubby flat light-brown creature with left-white and right-purple flowers as seen from the front, huge watery dark-brown eyes with white bubble highlights clearly visible inside its round glasses lenses, teardrops, || blush lines, and no nose)`
 - **Tofu（日常态，召唤 `@Tofu`）**：
   `Tofu (the flat creamy-white creature slightly taller than Tato, with small nub ears, an upper-right wavy line on its head, fluffy fur tufts on both lower cheeks, huge round watery dark eyes with white bubble highlights, flat pink // cheek marks, and no nose)`
 - **Moss（日常态，召唤单只 `@Moss`）**：
@@ -97,7 +97,7 @@ Pure flat 2D hand-drawn cartoon animation strictly matching the clean flat cel-c
 ### `@tato` Character Info（直接复制填入）
 ```text
 Name: Tato (Hotpot Tribe, main protagonist).
-Visual Design (100% Flat 2D): A chubby 2-head-tall warm light-brown potato creature (#E3C9A0) with rounded medium-thick dark-brown outlines (#3B2F2F), 100% solid flat color fills, ZERO shading, ZERO gradients, ZERO body highlights, and no animal ears. Two five-petal potato flowers with yellow centers grow directly from the upper sides of its head like hair: LEFT flower is white (#FFFFFF), RIGHT flower is purple (#9B7EDE), no headband. Compact face slightly below vertical center with NO nose: thick round dark-brown glasses with opaque off-white lenses hiding its eyes normally, tiny expressive eyebrows above the frames, a tiny flat mouth tucked between the bottom rims, and two flat pink vertical blush lines (||) under the outer edges. Only during intense emotion (crying, moved, shocked) do huge watery dark eyes with white bubble highlights shine through the lenses.
+Visual Design (100% Flat 2D): A chubby 2-head-tall warm light-brown potato creature (#E3C9A0) with rounded medium-thick dark-brown outlines (#3B2F2F), 100% solid flat color fills, ZERO shading, ZERO gradients, ZERO body highlights, and no animal ears. Two five-petal potato flowers with yellow centers grow directly from the upper sides of its head like hair: seen from the front, the LEFT flower is white (#FFFFFF) and the RIGHT flower is purple (#9B7EDE); the white flower grows on Tato's own right side, so from behind the purple flower is on the left and the white one on the right; no headband. Compact face slightly below vertical center with NO nose: thick round dark-brown glasses with opaque off-white lenses hiding its eyes normally, tiny expressive eyebrows above the frames, a tiny flat mouth tucked between the bottom rims, and two flat pink vertical blush lines (||) under the outer edges. Only during intense emotion (crying, moved, shocked) do huge watery dark eyes with white bubble highlights shine through the lenses.
 Personality & Quirks: Looks deadpan or serious on the outside, actually very shy, gentle, sensitive, and hard-working for friends and the community; struggles to express feelings aloud, talks more and gets funny only around best friends Tofu and Moss. Loves cats, gardening flowers, eating sweet kuih, and sunbathing, though often hangs out in its cool underground burrow to escape the tropical heat.
 Voice & Movement: Tiny, soft, squeaky-cute cartoon mascot voice—very gentle, shy, soft-spoken, short quiet sentences. Small hesitant bouncy steps, fidgets with stubby hands.
 ```
@@ -131,6 +131,7 @@ Project Style, Perspective & World Rules (Human 101):
 3. Living Background Motion & Consistency: Keep the attached background layout faithful without redesigning furniture (always use Image → Start Frame for key shots). Always add 1-2 subtle ambient background motions so scenes feel alive (e.g., spinning ceiling/standing fan, rising hot coffee steam, gently swaying banana leaves or kite).
 4. Character Face & Audio Rule: Normal mode has NO noses and compact features (Tato's opaque white glasses hide its eyes normally unless intense emotion). Only use deadpan L-shaped nose gag faces when explicitly attaching a *-meme asset. Max 1 speaking character per clip; clean dry dialogue audio only (no background music, no footsteps); no subtitles or on-screen text.
 5. World Setting: Sunny, peaceful, moneyless Malaysian/Southeast Asian utopian island ("Neutral Island") with shophouses, kopitiam, sundry shops, stilt houses, and cozy underground burrows.
+6. Camera, Axis & Facing Continuity: Generate every clip with a static camera (no zoom, no pan; push-ins are added later in editing). Within one scene keep each character on the same side of the frame across consecutive shots (180-degree rule) and keep their looking direction consistent. Close-ups reuse the same background as the scene's master wide shot. Tato's white flower grows on its own right side: front view = white on the viewer's left; facing screen-right = white flower in front; facing screen-left = purple flower in front; back view = purple on the viewer's left, white on the viewer's right. Never mirror Tato.
 ```
 
 ---
@@ -321,10 +322,99 @@ Audio: Complete comedic silence, then one dry single blink "plink" sound. No dia
 
 ```text
 [v4 通用视觉风格前缀]
-Scene: Using the attached <room / classroom / street / bathhouse> background.
+Scene: Using the attached <room / classroom / street / bathhouse> background <master wide / left-side crop / right-side crop>.
 Characters & Action: <@角色 或 拖入的 *-meme.jpg> <一个 8 秒内能干净完成的单一动作>. Keep 100% flat 2D solid colors with zero shading.
-Camera: Static camera, <wide shot / medium shot / close-up>, 9:16 vertical.
+Facing: <@Tato faces screen-right (white flower in front) / faces screen-left (purple flower in front) / faces the camera / has its back to the camera (purple flower on the viewer's left, white on the right)>.
+Camera: Static camera, <wide shot / medium shot / close-up / over-the-shoulder>, 9:16 vertical. No zoom, no pan.
 Dialogue: <无台词写 "No dialogue."；有台词只让一人说：@角色 speaks using @Voice in <固定嗓音锚点>: "<≤8 个英文词>".>
 Audio: <环境音与动作音效>.
 No subtitles, no on-screen text.
+```
+
+> **对照分镜表填空**：`Scene` 的母版 / 裁切对应分镜「机位」栏，`Facing` 对应「角色朝向」栏（不涉及 Tato 时可删掉这一行）。分镜里的「后期运镜」**不写进 prompt**：生成永远静态，推镜在剪映里加。过肩 / 侧身 / 背面镜头先按第 6 节备好转身图和裁切底图。
+
+---
+
+## 6. 转身图 & 多机位起帧（v5 · 推镜 / 切机位配套）
+
+> 规则总览见 `bible/visual-style.md`「镜头语言」。全部在 Flow **Image** 模式生成；多格转身表出图后**先裁成单张**再存进 `asserts/characters/转身图/`（与 Moss 单只裁切同理，否则视频里会冒出多只角色）。
+
+### 6.1 Tato 转身图（朝右一套 + 朝左一套，不可镜像）
+
+- **挂载**：`日常资产/tato-normal.jpg`
+- **朝右套**（出 4 格：正面 / 3/4 朝右 / 侧面朝右 / 背面）→ 裁出 `tato-3q-right.jpg`、`tato-side-right.jpg`、`tato-back.jpg`
+
+```text
+Use the attached image as the EXACT character design and flat 2D style reference.
+Character turnaround sheet of this same character: 4 full-body views in one row on a plain flat light-blue background (#DCEBF5), same size, same ground line: (1) front view, (2) three-quarter view facing screen-right, (3) side profile facing screen-right, (4) back view.
+Keep every design detail identical: chubby 2-head-tall warm light-brown body (#E3C9A0), rounded medium-thick #3B2F2F outlines, thick round dark-brown glasses with opaque off-white lenses, no nose, no ears, || pink blush lines.
+Flower placement (critical): the WHITE flower grows from the character's own RIGHT side of the head, the PURPLE flower from its own LEFT side. Front view: white on the viewer's left. Facing screen-right: the white flower is in front, the purple one mostly hidden behind the head. Back view: no face visible, just the smooth round back of the head, with the PURPLE flower on the viewer's left and the WHITE flower on the viewer's right.
+100% flat solid fills, ZERO shading, ZERO gradients, ZERO highlights, no text, no labels.
+```
+
+- **朝左套**（出 2 格）→ 裁出 `tato-3q-left.jpg`、`tato-side-left.jpg`
+
+```text
+Use the attached image as the EXACT character design and flat 2D style reference.
+Character turnaround sheet of this same character: 2 full-body views in one row on a plain flat light-blue background (#DCEBF5), same size, same ground line: (1) three-quarter view facing screen-left, (2) side profile facing screen-left.
+Keep every design detail identical: chubby 2-head-tall warm light-brown body (#E3C9A0), rounded medium-thick #3B2F2F outlines, thick round dark-brown glasses with opaque off-white lenses, no nose, no ears, || pink blush lines.
+Flower placement (critical): the WHITE flower grows from the character's own RIGHT side of the head, the PURPLE flower from its own LEFT side. Facing screen-left: the PURPLE flower is in front, the white one mostly hidden behind the head. Do NOT simply mirror a right-facing view.
+100% flat solid fills, ZERO shading, ZERO gradients, ZERO highlights, no text, no labels.
+```
+
+### 6.2 Tofu 转身图
+
+- **挂载**：`日常资产/tofu-normal.jpg`；朝右套用下面这条，朝左套把 `screen-right` 改成 `screen-left` 只出 3/4 和侧面两格（波浪线在 Tofu 自己的左侧，所以朝左时波浪线一侧朝向观众）。
+
+```text
+Use the attached image as the EXACT character design and flat 2D style reference.
+Character turnaround sheet of this same character: 4 full-body views in one row on a plain flat light-blue background (#DCEBF5), same size, same ground line: (1) front view, (2) three-quarter view facing screen-right, (3) side profile facing screen-right, (4) back view.
+Keep every design detail identical: creamy-white (#FBF6EA) body, rounded medium-thick #3B2F2F outlines, two small pointed-round nub ears, fluffy fur tufts on both lower cheeks, huge round watery dark eyes, // cheek marks, no nose.
+Wavy notch line (critical): the single wavy tofu-notch line sits on the character's own LEFT upper crown, which is the viewer's upper-right in front view and the viewer's upper-left in back view. Back view: no face visible, just the smooth round back of the head with both nub ears.
+100% flat solid fills, ZERO shading, ZERO gradients, ZERO highlights except the white catchlight dots inside the eyes, no text, no labels.
+```
+
+### 6.3 Moss 转身图（对称，另一侧可镜像）
+
+- **挂载**：单只裁切后的 `日常资产/moss-normal.jpg` → 裁出 `moss-3q.jpg`、`moss-side.jpg`、`moss-back.jpg`
+
+```text
+Use the attached image as the EXACT character design and flat 2D style reference.
+Character turnaround sheet of this same character: 4 full-body views in one row on a plain flat light-blue background (#DCEBF5), same size, same ground line: (1) front view, (2) three-quarter view facing screen-right, (3) side profile facing screen-right, (4) back view.
+Keep every design detail identical: tiny round fluffy muted-green moss-ball (#6F995B with lighter tufts #8DB96A), jagged fluffy contour, rounded medium-thick #3B2F2F outlines, two thin green spore stalks with round caps on top, two tiny round nub ears on the upper sides, tiny stubby hands and feet, wide bean-shaped dark eyes, two dark lower-cheek dimple dots, no nose. Back view: no face visible, just the fluffy round back with both spore stalks and nub ears.
+100% flat solid fills, ZERO shading, ZERO gradients, ZERO highlights except the white catchlight dots inside the eyes, no text, no labels.
+```
+
+### 6.4 母版裁切重绘（机位 `A裁左` / `A裁右`）
+
+1. 按机位卡在 Mac「预览」里从母版裁出角色身后那一块：框保持 **9:16 比例**，约为母版的 55–65% 大小。
+2. Flow Image 挂裁好的图，跑下面这条重绘回全分辨率，存为 `asserts/scene/机位/<场景名>-A-left.jpg` / `-A-right.jpg`。
+
+```text
+Use the attached cropped background as the EXACT layout: redraw it as a clean full-resolution 9:16 vertical image. Keep every object, its position, size and color exactly as attached; do not add, remove or move anything. Crisp rounded #3B2F2F outlines, 100% flat solid pastel fills, ZERO shading, ZERO gradients, ZERO blur, no characters, no text.
+```
+
+### 6.5 过肩镜头起帧（OTS）
+
+- **挂载**：听话一方背后的裁切底图（例：`tato-underground-A-right.jpg`）+ `转身图/tato-back.jpg` + `@Tofu`
+- 出图验收后放进 **Frames to Video → Start Frame** 再动起来。
+
+```text
+[v4.1 通用视觉风格前缀]
+Over-the-shoulder shot inside the attached background crop (keep its furniture exactly as attached).
+Foreground LEFT: the back of Tato's head and shoulder from the attached tato-back image, large and cut off by the left frame edge; seen from behind, its PURPLE flower is on the viewer's left and the WHITE flower on the viewer's right.
+Midground RIGHT: @Tofu faces the camera in three-quarter view, looking toward Tato.
+Camera: Static eye-level over-the-shoulder medium close-up, 9:16 vertical. No zoom, no pan.
+```
+
+### 6.6 反打底图（机位 B，仅在剧情需要时）
+
+- **挂载**：该场景母版图 + 俯视图；**先在俯视图上设计好那面没出现过的墙**，再把 `< >` 填完。
+- 预期要用 Edit 修几轮（左右对调最容易错）。
+
+```text
+Use the attached background as the EXACT room, style and furniture reference. Generate the REVERSE ANGLE of this same room: the camera has turned 180 degrees and now stands in front of <母版里正对镜头的那面墙/家具，例：the blue sofa>, looking back toward the side of the room that was behind the original camera.
+Left-right swap (critical): objects that were on the LEFT of the attached image now appear on the RIGHT, and vice versa; objects that were in the foreground are now further away. <按俯视图逐项写，例：the wooden ladder and round ceiling hatch now on the RIGHT, Moss's moss-framed tunnel on the LEFT, the round wooden table, stools and cat-shaped rug now in the midground.>
+The newly visible wall shows: <你对那面墙的设计>.
+Empty background only, NO characters, vertical 9:16, same flat 2D cel style: rounded #3B2F2F outlines, 100% flat solid pastel fills, ZERO shading, ZERO gradients, ZERO blur, no text.
 ```
