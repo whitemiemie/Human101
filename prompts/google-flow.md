@@ -1,7 +1,7 @@
 # Google Flow 2D 动画、角色库与固定音色全指南（v4 · `tato-normal` 画风锁定版）
 
 > 提示词正文全部用英文（模型理解最稳定），操作说明用中文。
-> 目前你的角色图已全部生成完毕（见 `asserts/characters/`），本文指导你如何在 Google Flow 里正式建角色库、锁音色、补齐 4 张空场景并开拍第一集。
+> 目前你的角色图已全部生成完毕（见 `asserts/characters/`），本文指导你如何在 Google Flow 里建角色库、锁音色、管理场景库，以及开拍每一集。
 
 ---
 
@@ -14,12 +14,12 @@
 #### A. 在左侧 `Characters` 创建 3 个核心主角（用于 `@` 一键召唤 + 锁一致性）
 - **路径**：项目左侧导航栏点 **`Characters`** → 点 **`New Character`** → 上传单人参考图 + 填简短描述 → 生成保存。
 - **建角避坑铁律**：
-  1. **只传单人全身图，绝不传多格拼图！** 上传 `@Moss` 前，一定要先把现在四格的 `moss-normal.jpg` 裁出单只再传，否则视频里会同时冒出 4 只 Moss。
+  1. **只传单人全身图，绝不传多格拼图！** `moss-normal.jpg` 现在已是单只；以后任何多格设定表（如 `moss-expression.jpg`）都要先裁成单只再传，否则视频里会同时冒出多只角色。
   2. **不要把「日常无鼻脸」和「L 鼻沙雕脸」塞进同一个 Character 里！** 一个 Character 是为了让 AI 锁定一套固定五官；把没鼻子和有大鼻子的图混在一起会让 AI 精神分裂。
   3. **推荐建立的 Characters 清单**：
      - `@Tato`：传 `日常资产/tato-normal.jpg`
      - `@Tofu`：传 `日常资产/tofu-normal.jpg`
-     - `@Moss`：传裁成单只后的 `日常资产/moss-normal.jpg`
+     - `@Moss`：传 `日常资产/moss-normal.jpg`（已是单只）
      - *(可选)* 如果沙雕硬切镜头用得极频繁，也可以单独建 `@Tato_Meme`、`@Tofu_Meme`、`@Moss_Meme`；如果每集只出现一两次，不用建进 Characters，放进下面的 Collection 随拖随用即可。
 
 #### B. 在 `Library` 建立 3 个 `Collections`（当素材收纳夹用）
@@ -27,7 +27,7 @@
 - **推荐建这 3 个 Collection**：
   1. `01-Cast-And-NPCs`：放 `npc-base.jpg`、`npc-bell.jpg` 等单集配角图；
   2. `02-Meme-And-States`：放 `tato-meme.jpg`、`tofu-meme.jpg`、`moss-meme.jpg`、`npc-meme.jpg`、`tato-cry.jpg`（拍反差特写镜头时，直接从这里拖一张进 `Ingredients`）；
-  3. `03-Scenes`：放接下来第 3 节要跑出来的 4 张常驻空场景图（`room`、`classroom`、`street`、`bathhouse`）。
+  3. `03-Scenes`：放第 3 节的常驻空场景图（目前 8 张：`tato-underground`、`tato-house-exterior`、`tofu-stilt-house`、`street-shophouse`、`kopitiam`、`sundry-shop`、`hotpot-onsen`、`white-cliffs`），以及 `asserts/scene/机位/` 里的裁切图与反打图。
 
 ---
 
@@ -113,7 +113,7 @@ Voice & Movement: Bright, bouncy, cheerful anime-style cartoon voice—warm, upb
 ### `@moss` Character Info（直接复制填入）
 ```text
 Name: Moss (Hotpot Tribe / Plant neighbor, deadpan comic relief & most loyal friend).
-Visual Design (100% Flat 2D): A tiny round fluffy muted-green moss-ball sprite (#6F995B with lighter green tufts #8DB96A, softly muted to blend harmoniously into pastel scenes), about one-third of Tato's height (small enough to sit on Tato's head between the two flowers, or half the height of a 3-tier tiffin carrier), with rounded medium-thick warm dark-brown outlines (#3B2F2F), 100% solid flat fills, ZERO shading, ZERO gradients, ZERO body highlights. Fluffy jagged contour, two thin green spore stalks with round caps on top, two tiny nub ears on the upper sides, and tiny stubby hands and feet. Compact face with NO nose: wide horizontal curved bean-shaped watery dark eyes with white bubble highlights, a tiny cheeky "w" or smirk mouth, and two small dark dimple dots symmetrically on the lower outer cheeks.
+Visual Design (100% Flat 2D): A tiny round fluffy moss-green moss-ball sprite (#74A857 with lighter green tufts #8DB96A), about one-third of Tato's height (small enough to sit on Tato's head between the two flowers, or half the height of a 3-tier tiffin carrier), with rounded medium-thick warm dark-brown outlines (#3B2F2F), 100% solid flat fills, ZERO shading, ZERO gradients, ZERO body highlights. Fluffy jagged contour, two thin green spore stalks with round caps on top, two tiny nub ears on the upper sides, and tiny stubby hands and feet. Compact face with NO nose: wide horizontal curved bean-shaped watery dark eyes with white bubble highlights, a tiny cheeky "w" or smirk mouth, and two small dark dimple dots symmetrically on the lower outer cheeks.
 Personality & Quirks: Lazy, unbothered, mildly deadpan "barely alive" vibe on the surface, yet secretly the most loyal friend in the trio. Sharp-tongued, hilariously sarcastic, and goofy; no single specialty, but knows a little of everything and squeezes in to help wherever needed because of its tiny size. Dislikes tropical heat (wilts slightly when too hot, puffs back up with water). Lives in a tiny cozy damp soil burrow under a metal mailbox next door to Tato, often popping through the tunnel to interrupt Tato's gloomy moods.
 Voice & Movement: Deep, gravelly, raspy middle-aged anime uncle voice (consistent low baritone pitch, lively brisk comic pace, cheeky playful grumpy-cute sass—NEVER high-pitched, NEVER childlike, NEVER slow or gloomy). Expressive tiny posture shifts, smug side-eyes, lively little gestures.
 ```
@@ -136,7 +136,12 @@ Project Style, Perspective & World Rules (Human 101):
 
 ---
 
-## 3. 下一步必做：生成「中性岛」吉伊卡哇极简南洋空场景（8 张）
+## 3. 场景库：「中性岛」吉伊卡哇极简南洋空场景（8 张已生成 + 新场景模板）
+
+> **当前状态（2026-12-25 核对）**：下面 8 张都已生成并存在 `asserts/scene/`。待处理：
+> - **4 张分辨率偏低**：`tato-underground.jpeg`、`kopitiam.jpeg`、`street-shophouse.jpeg`、`sundry-shop.jpeg` 只有 756×1344（其余 4 张是 1530×2720）。裁切机位和后期推镜都要放大，开拍下一集前先用 Flow 重出 / 放大到 1530×2720。
+> - **`street-shophouse.jpeg` 天上画死了一只风筝**（EP00 试跑道具）和一只睡猫：用 Edit 去掉风筝，或正式定为街景常驻元素。
+> - 新场景清单（稻田 kampung、mamak、新村、长屋等）见 `bible/world.md` 第 4 节「待做场景」，用本节末尾的「新场景万能模板」生成。
 
 > **⚠️ 极简提取铁律（把复杂南洋实景翻译成吉伊卡哇式极简 2D）**：
 > 1. **永远只挂 `日常资产/tato-normal.jpg` 当画风参考图**，**不要直接把 `asserts/scene/参考图/` 里的复杂实景照片喂进生图**（否则 AI 会把密密麻麻的花砖、电线、货架、木雕全部画进去，瞬间毁掉极简感）。
@@ -250,16 +255,27 @@ Use the attached image ONLY as the exact 2D line-art and 100% flat solid colorin
 Empty background scene only, NO characters, vertical 9:16 aspect ratio, ultra-minimalist Chiikawa-style landscape with 80% pure open breathing space. A serene seaside cliff meadow inspired by the White Cliffs: a gentle flat soft-green grassy hilltop in the lower foreground sloping smoothly to a clean flat pure-white chalk cliff edge on the side, overlooking a calm flat pale-aqua sea and a gorgeous expansive bright sunny sky (#9AD0F5) with big dreamy fluffy hand-drawn flat white cumulus clouds layered near the horizon and three tiny curved minimalist seabirds gliding in the sea breeze. Near the left edge of the grass path stands one tiny cute minimalist pastel-white rounded arch checkpoint gate with a simple blank little sign (no text). Ultra-peaceful, zero rock textures, zero clutter, no text, no letters.
 ```
 
+### 新场景万能模板（从 `bible/world.md`「待做场景」表里抄「留」的那一格填进来）
+
+- **上传参考图**：`日常资产/tato-normal.jpg`（只锁画风）。**不要**上传 `参考图/` 里的实景照片。
+- 生成后存 `asserts/scene/<英文场景名>.jpg`（1530×2720），放进 Flow 的 `03-Scenes`，并把 `bible/world.md` 待做表里那一行标成 ✅。
+
+```text
+Use the attached image ONLY as the exact 2D line-art and 100% flat solid coloring style reference (same medium-thick rounded #3B2F2F dark-brown outlines, completely flat solid pastel fills, ZERO shading, ZERO gradients, ZERO 3D lighting) — do NOT include the character anywhere in this image.
+
+Empty background scene only, NO characters, vertical 9:16 aspect ratio, ultra-minimalist Chiikawa-style cozy picture-book layout with 70% clean open breathing space. <一句话场景：例 A sunny Malaysian kampung beside wide paddy fields>: <「留」里的 2–4 个标志元素，逐个写清形状和颜色>. Wide clean flat open ground in the lower foreground leaving plenty of empty room for characters. <天空 / 室内顶部：例 a bright sunny tropical sky (#9AD0F5) with big fluffy flat white cumulus clouds>. Extremely simple rounded shapes, zero clutter, zero textures, <「丢」里最容易被 AI 画进去的 2–3 样东西，写成 zero ...>, absolutely no text, no letters, no signs.
+```
+
 ---
 
 ## 4. 开拍前一致性测试（6 条 8 秒视频实测）
 
-4 张空场景备好、3 个主角建进 `Characters`（记住 `@Moss` 用单只裁切图！）并选好 `Voices` 后，用 **Omni Flash → Video → Ingredients（9:16 竖屏）** 跑这 6 条测试：
+场景图备好、3 个主角建进 `Characters`并选好 `Voices` 后，用 **Omni Flash → Video → Ingredients（9:16 竖屏）** 跑这 6 条测试：
 
 ```text
 # 测试 1：单人走路（检验 tato-normal 纯平涂与左白右紫花朵稳定性）
-# 挂载：@Tato + room.jpg 或 street.jpg
-[v4 通用视觉风格前缀]
+# 挂载：@Tato + street-shophouse.jpeg
+[v4.1 通用视觉风格前缀]
 Scene: Using the attached street background.
 Action: @Tato walks from left to right with tiny bouncy steps, its white left flower and purple right flower bobbing gently, then stops in the center and tilts its head shyly. Keep 100% flat solid colors with zero shading.
 Camera: Static camera, medium full shot, 9:16 vertical.
@@ -268,9 +284,9 @@ Audio: Soft pattering footsteps, gentle breeze. No dialogue.
 
 ```text
 # 测试 2：双人同框互动（检验身高差与毛 Tofu 绒毛脸颊稳定性）
-# 挂载：@Tato + @Tofu + room.jpg
-[v4 通用视觉风格前缀]
-Scene: Inside the attached apartment living room background.
+# 挂载：@Tato + @Tofu + tato-underground.jpeg
+[v4.1 通用视觉风格前缀]
+Scene: Inside the attached underground burrow background.
 Action: @Tofu bounces slightly with excitement, fluffy lower cheeks jiggling, and hands a tiny flat pastel mug to @Tato. @Tato takes the mug carefully with both stubby hands.
 Camera: Static camera, medium shot, 9:16 vertical.
 Audio: Cozy room tone, a tiny cute "boing" bounce sound, soft cup clink. No dialogue.
@@ -278,9 +294,9 @@ Audio: Cozy room tone, a tiny cute "boing" bounce sound, soft cup clink. No dial
 
 ```text
 # 测试 3：Tato 情绪爆发透过眼镜露眼
-# 挂载：tato-cry.jpg + room.jpg
-[v4 通用视觉风格前缀]
-Scene: Inside the attached apartment living room background.
+# 挂载：tato-cry.jpg + tato-underground.jpeg
+[v4.1 通用视觉风格前缀]
+Scene: Inside the attached underground burrow background.
 Action: Tato (from the attached crying character image) trembles slightly, huge watery dark eyes with white bubble highlights shining clearly inside its round glasses lenses as flat light-blue cartoon teardrops roll down, sniffing pitifully.
 Camera: Static camera, medium close-up, 9:16 vertical.
 Audio: A tiny soft sniffle sound. No dialogue.
@@ -288,9 +304,9 @@ Audio: A tiny soft sniffle sound. No dialogue.
 
 ```text
 # 测试 4：Moss 大叔音锁音色测试（跑 2 次对比嗓音是否完全一致！）
-# 挂载：单只 @Moss + room.jpg + Moss 的专属 Voice
-[v4 通用视觉风格前缀]
-Scene: Inside the attached apartment living room, close-up on the sofa armrest.
+# 挂载：@Moss + tato-underground.jpeg + Moss 的专属 Voice
+[v4.1 通用视觉风格前缀]
+Scene: Inside the attached underground burrow, close-up on the sofa armrest.
 Action: @Moss sits lazily on the sofa arm with half-lidded bean-shaped eyes and lower-cheek dimple dots, lets out a tiny sigh, and speaks using @Voice in a deep, gravelly, tired middle-aged man's voice: "You forgot your keys. Again."
 Camera: Static camera, close-up, 9:16 vertical.
 Audio: A dry tired sigh followed by the spoken line. No subtitles.
@@ -298,9 +314,9 @@ Audio: A dry tired sigh followed by the spoken line. No subtitles.
 
 ```text
 # 测试 5：Tato 小孩音反差口型测试
-# 挂载：@Tato + room.jpg + Tato 的专属 Voice
-[v4 通用视觉风格前缀]
-Scene: Inside the attached apartment living room.
+# 挂载：@Tato + tato-underground.jpeg + Tato 的专属 Voice
+[v4.1 通用视觉风格前缀]
+Scene: Inside the attached underground burrow.
 Action: @Tato stands stiffly on the rug with opaque round glasses, pauses for one beat, then speaks using @Voice in a small, shy, high-pitched young child's voice: "...I did not." Followed by one full second of awkward silence.
 Camera: Static camera, medium shot, 9:16 vertical.
 Audio: Quiet room tone and the spoken line. No subtitles.
@@ -308,9 +324,9 @@ Audio: Quiet room tone and the spoken line. No subtitles.
 
 ```text
 # 测试 6：硬切沙雕脸反应特写测试
-# 挂载：tato-meme.jpg + room.jpg
-[v4 通用视觉风格前缀]
-Scene: Inside the attached apartment living room.
+# 挂载：tato-meme.jpg + tato-underground.jpeg
+[v4.1 通用视觉风格前缀]
+Scene: Inside the attached underground burrow.
 Action: Smash-cut reaction shot of Tato wearing the exact deadpan gag face from the attached character image (thin connected round glasses rings framing horizontal white-sclera dot-pupil eyes, prominent L-shaped nose, nasolabial folds, and || blush lines). Tato stays completely frozen like a statue for two seconds, then blinks its deadpan eyes once slowly.
 Camera: Static camera, tight close-up, 9:16 vertical.
 Audio: Complete comedic silence, then one dry single blink "plink" sound. No dialogue.
@@ -318,12 +334,14 @@ Audio: Complete comedic silence, then one dry single blink "plink" sound. No dia
 
 ---
 
-## 5. 正片单镜头万能模板（进入 EP01 分镜直接复制填空）
+## 5. 正片单条 8 秒长镜头万能模板（每集直接复制填空）
+
+> **v6 节奏（2026-12-25）**：一条 = 一个完整小段落（铺垫 → 动作 → 反应），默认生成 **8 秒**。剪辑时在同一条里用 punch-in 切出「近景」，不再每 4 秒换一次生成。规则见 `bible/visual-style.md`「长镜头 + 剪辑内切」。
 
 ```text
-[v4 通用视觉风格前缀]
-Scene: Using the attached <room / classroom / street / bathhouse> background <master wide / left-side crop / right-side crop>.
-Characters & Action: <@角色 或 拖入的 *-meme.jpg> <一个 8 秒内能干净完成的单一动作>. Keep 100% flat 2D solid colors with zero shading.
+[v4.1 通用视觉风格前缀]
+Scene: Using the attached <tato-underground / kopitiam / street-shophouse / sundry-shop / ...> background <master wide / left-side crop / right-side crop>.
+Characters & Action (8 seconds, one continuous beat): 0–3s <铺垫：角色在做什么>; 3–6s <动作或台词>; 6–8s <反应，并在最后 1 秒保持基本静止，方便剪辑落点或接下一条 Start Frame>. Keep 100% flat 2D solid colors with zero shading.
 Facing: <@Tato faces screen-right (white flower in front) / faces screen-left (purple flower in front) / faces the camera / has its back to the camera (purple flower on the viewer's left, white on the right)>.
 Camera: Static camera, <wide shot / medium shot / close-up / over-the-shoulder>, 9:16 vertical. No zoom, no pan.
 Dialogue: <无台词写 "No dialogue."；有台词只让一人说：@角色 speaks using @Voice in <固定嗓音锚点>: "<≤8 个英文词>".>
@@ -331,7 +349,9 @@ Audio: <环境音与动作音效>.
 No subtitles, no on-screen text.
 ```
 
-> **对照分镜表填空**：`Scene` 的母版 / 裁切对应分镜「机位」栏，`Facing` 对应「角色朝向」栏（不涉及 Tato 时可删掉这一行）。分镜里的「后期运镜」**不写进 prompt**：生成永远静态，推镜在剪映里加。过肩 / 侧身 / 背面镜头先按第 6 节备好转身图和裁切底图。
+> **对照镜头表填空**（`01_制作.md`）：`Scene` 的母版 / 裁切对应「机位」栏，`Facing` 对应「角色朝向」栏（不涉及 Tato 时可删掉这一行），0–3s / 3–6s / 6–8s 对应「段落内容」栏。「剪辑内切」和「后期运镜」**不写进 prompt**：生成永远静态，推镜和 punch-in 在剪映里加。过肩 / 侧身 / 背面镜头先按第 6 节备好转身图和裁切底图。
+>
+> **一条里有两人对话时**：仍然只让一人开口。做法是同一个机位生成两条 8 秒（A 说 + B 听、B 说 + A 听），剪辑时交替切，再配 punch-in 做出正反打的感觉。
 
 ---
 
@@ -381,7 +401,7 @@ Wavy notch line (critical): the single wavy tofu-notch line sits on the characte
 ```text
 Use the attached image as the EXACT character design and flat 2D style reference.
 Character turnaround sheet of this same character: 4 full-body views in one row on a plain flat light-blue background (#DCEBF5), same size, same ground line: (1) front view, (2) three-quarter view facing screen-right, (3) side profile facing screen-right, (4) back view.
-Keep every design detail identical: tiny round fluffy muted-green moss-ball (#6F995B with lighter tufts #8DB96A), jagged fluffy contour, rounded medium-thick #3B2F2F outlines, two thin green spore stalks with round caps on top, two tiny round nub ears on the upper sides, tiny stubby hands and feet, wide bean-shaped dark eyes, two dark lower-cheek dimple dots, no nose. Back view: no face visible, just the fluffy round back with both spore stalks and nub ears.
+Keep every design detail identical: tiny round fluffy moss-green moss-ball (#74A857 with lighter tufts #8DB96A), jagged fluffy contour, rounded medium-thick #3B2F2F outlines, two thin green spore stalks with round caps on top, two tiny round nub ears on the upper sides, tiny stubby hands and feet, wide bean-shaped dark eyes, two dark lower-cheek dimple dots, no nose. Back view: no face visible, just the fluffy round back with both spore stalks and nub ears.
 100% flat solid fills, ZERO shading, ZERO gradients, ZERO highlights except the white catchlight dots inside the eyes, no text, no labels.
 ```
 

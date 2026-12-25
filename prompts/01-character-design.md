@@ -5,23 +5,22 @@
 
 ---
 
-## 0. 当前已生成角色资产体检表（进度归档）
+## 0. 当前角色资产体检表（2026-12-25 按磁盘核对）
 
-| 分类 | 文件 | 当前状态与检查结论 |
+| 分类 | 文件 | 状态 |
 |---|---|---|
-| **日常资产** | `tato-normal.jpg` | ✅ **完美（全剧画风总标尺）**：线条、纯平涂色块、左白右紫土豆花、圆框白片眼镜、`||` 线条腮红完全到位 |
-| **日常资产** | `tofu-normal.jpg` | ✅ **完美**：纯平涂零阴影、小凸耳、头顶右上豆腐缺口波浪线、脸颊毛绒感、无鼻水灵大眼、`//` 印第安纹与 `tato-normal` 画风 100% 统一 |
-| **日常资产** | `moss-normal.jpg` | ⚠️ **画风完美，但需裁切单只**：目前图里是 2×2 四格拼图！请裁出单只（左上坏笑款或右上 `w` 嘴款）存为 `moss-normal.jpg`，原四格图改名 `moss-expression.jpg` 移入状态文件夹，否则喂给视频会一次冒出 4 只 Moss |
-| **日常资产** | `npc-base.jpg` / `npc-bell.jpg` | ✅ **完美**：纯平涂光滑素体 + 正居中黑点豆豆眼 + 倒扣黄铜摇铃毛线帽，画风完全一致 |
-| **日常资产** | `trio-lineup.jpg` | ✅ **完美**：三人身高比例标准（注：状态文件夹里有一张完全重复的 `trio-lineup.jpg` 可删掉） |
-| **状态与反差** | `tato-meme.jpg` / `tofu-meme.jpg` / `moss-meme.jpg` | ✅ **完美**：纯平涂手绘 2D 风，简化单线圆镜框/`||` 腮红、`//` 印第安纹、酒窝黑点与 L 鼻法令纹全部准确 |
-| **状态与反差** | `nps-meme.jpg` | ✅ **画面完美，改个文件名**：顺手重命名为 `npc-meme.jpg` 即可 |
-| **状态与反差** | `tofu-expression.jpg` | ✅ **完美（多格参考表）**：6 格纯平涂表情，拍视频若需特定表情可单格裁出使用 |
-| **状态与反差** | `tato-cry.jpg` | ⚠️ **可用，有轻微画风偏差**：脸颊与鼻梁多了柔和喷枪渐变粉红晕，且右紫花贴近竖屏裁切边缘；若想 100% 对齐 `tato-normal` 纯平涂，可用下方 **F1 指令**一键洗掉柔边红晕 |
-| **状态与反差** | `tato-state.jpg` | ⚠️ **多格参考表（用时需单格裁出）**：中间「花朵疯长+沾泥」很棒；最右「土豆泥态」带了立体高光白条和体积阴影，若要用土豆泥镜头，建议用下方 **F2 指令**压回纯平涂 |
+| **日常资产** | `tato-normal.jpg` | ✅ 全剧画风总标尺 |
+| **日常资产** | `tofu-normal.jpg` | ✅ |
+| **日常资产** | `moss-normal.jpg` | ✅ 已是单只（叉腰坏笑款）；实测主色约 `#74A857`，文档已统一 |
+| **日常资产** | `npc-base.jpg` / `npc-bell.jpg` | ✅ |
+| **日常资产** | `trio-lineup.jpg` | ✅ 身高比例参考 |
+| **反差与状态资产** | `tato-meme.jpg` / `tofu-meme.jpg` / `moss-meme.jpg` / `npc-meme.jpg` | ✅ |
+| **反差与状态资产** | `tofu-expression.jpg` / `moss-expression.jpg` | ✅ 多格参考表，用时单格裁出 |
+| **反差与状态资产** | `tato-cry.jpg` | ⚠️ 脸颊有喷枪柔边红晕；要 100% 对齐纯平涂就跑 **F1** |
+| **反差与状态资产** | `tato-state.jpg` | ⚠️ 多格表；「土豆泥态」带立体高光，要用就跑 **F2** 生成 `tato-mashed.jpg` |
+| **待做** | `asserts/characters/转身图/` | ❌ 还没有，按下一集分镜需要再做（prompt 见 `prompts/google-flow.md` 第 6 节） |
 
-> **文件夹命名整理小贴士**：
-> Mac 访达里带斜杠的名称 `反差/状态资产` 在底层系统里会被存成 `反差:状态资产`，建议改名为不含斜杠的 **`反差与状态资产`**；根目录的 8 张手绘 `.jpeg` 可收进新建的 **`手稿原图`** 子文件夹，保持清爽。
+> 文件夹已整理成 `日常资产/`、`反差与状态资产/`、`手稿原图/`（8 张铅笔手稿 `.jpeg`）。
 
 ---
 
@@ -70,7 +69,7 @@ Match the exact 100% flat 2D hand-drawn line and solid flat coloring style of th
 Keep the exact smooth-headed pale warm grey-cream (#EAE6DF) NPC creature from the second attached image (same wide smooth oval head, 2-head-tall stubby body, simple centered solid black dot eyes, tiny flat line mouth, no nose, no blush). Place <填入代表该心理机制的帽子配件，例如：a simple flat pastel blue postman cap on top of its head featuring a clean hand-drawn circular loop arrow symbol (no letters)>. Full-body front view.
 ```
 
-### F4. 单集新道具生成万能模板（如 EP01 的土豆电池灯泡、惊喜蛋糕）
+### F4. 单集新道具生成万能模板（如土豆电池灯泡、惊喜蛋糕）
 
 - **上传参考图（1 张）**：`日常资产/tato-normal.jpg`（只借用它的线条粗细与纯平涂色感）
 
@@ -107,7 +106,7 @@ Character reference of Moss: tiny round fluffy moss-ball creature in solid moss 
 
 ### D 步：NPC 与身高合照（`npc-base.jpg`、`npc-bell.jpg`、`trio-lineup.jpg`）
 - 素体 NPC：`#EAE6DF` 光滑横椭圆头二头身，无耳无毛绒无鼻无腮红，Y=50% 正居中两个纯黑小点豆豆眼 + 极短平线小嘴；机制 NPC `npc-bell.jpg` 头顶倒扣黄铜摇铃当毛线帽。
-- 身高比例：Tofu 最高（约 Tato 的 1.1–1.15 倍），Tato 圆滚中等，Moss 宽约 Tato 头宽 1/3～1/2 坐在 Tato 头顶白花与紫花之间。
+- 身高比例：Tofu 最高（约 Tato 的 1.15 倍），Tato 圆滚中等，Moss 宽约 Tato 头宽 1/3～1/2 坐在 Tato 头顶白花与紫花之间。
 
 ### E 步：通用沙雕表情卡（`tato-meme.jpg`、`tofu-meme.jpg`、`moss-meme.jpg`、`npc-meme.jpg`）
 - 统一换上占脸部中轴 50% 的横向眼白小黑瞳死鱼眼 + 写实 L 型高鼻梁 + 八字法令纹 `/ \`；Tato 用简化相连单线透明圆圈框住死鱼眼并保留 `||` 腮红，Tofu 保留 `//` 印第安纹，Moss 保留两点黑酒窝，NPC 无附加记号。

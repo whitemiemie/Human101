@@ -1,17 +1,17 @@
 # 角色设定（v4 手稿定稿版 · 2026-12-11）
 
-> **版本说明**：本版基于手绘原稿（`asserts/characters/*.HEIC`）全面重构，彻底取代旧版 v2「食物几何块加五官」与 v3 早期试稿。
+> **版本说明**：本版基于手绘原稿（`asserts/characters/手稿原图/*.jpeg`）全面重构，彻底取代旧版 v2「食物几何块加五官」与 v3 早期试稿。
 > 核心确立：**同物种体型基底 + 角色专属细节剪影 +「日常紧凑无鼻脸 / 通用沙雕脸」双轨表情系统**。
 
 ---
 
-## 1. 物种基底与体型比例（参照 `角色之间比例.HEIC`）
+## 1. 物种基底与体型比例（参照 `手稿原图/角色之间比例 Large.jpeg`）
 
 - **同物种基底（Tato、Tofu、全镇 NPC）**：
   - 全部采用「大圆头 + 小短身」的二头身幼态结构（头与身体分界清晰，头身比约 `1.1 : 1`～`1.2 : 1`，四肢为短短的小圆柱）。
   - 放弃直接把方块豆腐或土豆画上脸的做法，改靠**头顶生长物、脸颊轮廓质感、配色与专属五官记号**拉开剪影辨识度。
 - **跨角色比例（Inter-character）**：
-  - **Tofu（略高）**：总高约为 Tato 的 **1.1–1.15 倍**，大圆头配略修长一点的小身子。
+  - **Tofu（略高）**：总高约为 Tato 的 **1.15 倍**，大圆头配略修长一点的小身子。
   - **Tato & NPC（中等偏矮圆）**：Tato 头型更宽圆，下半身更敦实圆滚；NPC 与 Tato 身高相近，头型呈光滑横椭圆。
   - **Moss（最小，另一种生物）**：头身合一的迷你苔藓毛球，宽度约为 Tato 头宽的 **1/3～1/2**，总高（含孢子柄）约为 Tato 的 **1/3**，刚好能稳坐在 Tato 头顶两朵土豆花之间。
 
@@ -35,7 +35,7 @@
 | **Moss** | 居中（50%）；横向豆子眼总宽占球体宽 **60%–65%** | 眼睛中心线在球高 **Y = 50%–55%**；嘴与酒窝在 **65%–70%** | 体型极小，五官占比略放大保证远景可读；底部留空间接小短腿 |
 | **NPC（路人/机制）** | 居中（50%）；极简豆豆眼总宽占头宽 **35%–42%** | 豆豆眼落在头高正中 **Y = 48%–52%** | 居中极简小点眼，一眼与主角团「偏下大眼」拉开主配角层级 |
 
-### 轨道二：通用沙雕表情（参照 `沙雕表情.HEIC`）
+### 轨道二：通用沙雕表情（参照 `手稿原图/沙雕表情 Large.jpeg`）
 
 搞笑剧情、吐槽定格、无语或强烈反差时使用：
 
@@ -111,8 +111,8 @@
 
 ### Moss（朋友 · 火锅族/植物邻族 · 吐槽与最仗义担当）
 
-- **配色与质感**：深苔藓绿（`#5E8C4A`）配浅绿绒毛边（`#8DB96A`），**体积很小，脸看起来很可爱**。
-- **身体结构**（参照 `角色之间比例.HEIC`）：
+- **配色与质感**：苔藓绿（`#74A857`，以 `moss-normal.jpg` 实测为准）配浅绿绒毛边（`#8DB96A`），**体积很小，脸看起来很可爱**。
+- **身体结构**（参照 `手稿原图/角色之间比例 Large.jpeg`）：
   1. 浑身轮廓呈蓬松不规则的**毛绒感**圆球；
   2. 头顶长着两根细细的**绿色圆头孢子柄**；
   3. 球体两侧偏上方有一对**迷你小凸起耳朵**；
@@ -132,7 +132,7 @@
 
 全镇居民与主角团属于同一画风生态，不再使用纯几何方块/圆球：
 
-1. **基础素体（参照 `角色之间比例.HEIC` 右侧 `NPC`）**：
+1. **基础素体（参照 `手稿原图/角色之间比例 Large.jpeg` 右侧 `NPC`）**：
    - 与 Tato/Tofu 同物种的二头身小生物，头型为横向略宽的**光滑圆椭圆头**，无耳朵、无毛绒、无花朵、无任何脸部记号。肤色采用低饱和浅暖灰白/米灰色（如 `#EAE6DF`），避免抢主角团视觉焦点。
 2. **默认五官**：
    - **极简豆豆眼**：两个简单的实心小黑点（无高光气泡、无鼻子，平时不说话可不画嘴或只画极短小线），**位置和占比都在脸部正居中（Y 轴约 50%）**。
@@ -154,9 +154,9 @@ TATO (Normal): Tato, a chubby small potato-colored creature in warm light brown 
 
 TATO (Intense Emotion): Same Tato design, except huge watery dark-brown eyes packed with one large round white highlight and two tiny bubble highlights are now clearly visible shining through the round glasses lenses, with teardrops below.
 
-TOFU (Normal): Tofu, a cute creamy-white (#FBF6EA) small creature slightly taller than Tato (about 1.1x), with a big round head on a small soft body, short stubby arms and legs. Two small pointed-round nub ears on top of the head, a single irregular wavy hand-drawn line across the upper-right crown of the head suggesting a subtle tofu-block notch (same cream color, line only), and 2-3 soft fluffy fur tufts sticking out on both lower cheeks. Compact facial features placed slightly below the vertical center of the head with no nose: huge round dark-brown watery eyes filled with one large round white highlight and two tiny white bubble highlights plus subtle curved lower-eyelid lines, a tiny expressive mouth tucked compactly between the lower edges of the eyes, and a pair of short curved diagonal cheek marks (Indian dimple lines //) below the outer corners of both eyes.
+TOFU (Normal): Tofu, a cute creamy-white (#FBF6EA) small creature slightly taller than Tato (about 1.15x), with a big round head on a small soft body, short stubby arms and legs. Two small pointed-round nub ears on top of the head, a single irregular wavy hand-drawn line across the upper-right crown of the head suggesting a subtle tofu-block notch (same cream color, line only), and 2-3 soft fluffy fur tufts sticking out on both lower cheeks. Compact facial features placed slightly below the vertical center of the head with no nose: huge round dark-brown watery eyes filled with one large round white highlight and two tiny white bubble highlights plus subtle curved lower-eyelid lines, a tiny expressive mouth tucked compactly between the lower edges of the eyes, and a pair of short curved diagonal cheek marks (Indian dimple lines //) below the outer corners of both eyes.
 
-MOSS (Normal): Moss, a tiny round fluffy moss-ball sprite about one-third of Tato's height (small enough to sit on Tato's head between the two flowers), deep moss green (#5E8C4A) with lighter green fluffy tufts (#8DB96A). Fluffy jagged contour, two thin green spore stalks with small round caps on top of its head, two tiny round nub ears on its upper sides, and tiny stubby hands and feet at the bottom. Compact facial features in the middle-lower area with no nose: wide horizontal curved bean-shaped dark eyes filled with one large round white highlight and tiny white bubble highlights, a tiny cheeky "w" or smirk mouth tucked right under the inner corners of the bean eyes, and two small dark dimple dots placed symmetrically on its lower outer cheeks.
+MOSS (Normal): Moss, a tiny round fluffy moss-ball sprite about one-third of Tato's height (small enough to sit on Tato's head between the two flowers), moss green (#74A857) with lighter green fluffy tufts (#8DB96A). Fluffy jagged contour, two thin green spore stalks with small round caps on top of its head, two tiny round nub ears on its upper sides, and tiny stubby hands and feet at the bottom. Compact facial features in the middle-lower area with no nose: wide horizontal curved bean-shaped dark eyes filled with one large round white highlight and tiny white bubble highlights, a tiny cheeky "w" or smirk mouth tucked right under the inner corners of the bean eyes, and two small dark dimple dots placed symmetrically on its lower outer cheeks.
 
 NPC (Base / Mechanism): A plain smooth-headed small creature of the same 2-head-tall species as Tato, pale warm grey-cream (#EAE6DF), with a slightly wide smooth oval head, short stubby arms and legs, no ears, no fluff, no cheek marks, and two simple tiny solid black dot eyes centered right in the middle of its face with no nose. [For Mechanism NPCs, add a symbolic hat on top of its head, e.g., wearing a golden handbell like a beanie hat].
 

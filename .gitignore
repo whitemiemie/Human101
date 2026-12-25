@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# 视频只放本地 + Google Drive，不进 git
+episodes/**/*.mp4
+episodes/**/media/
+
+# EP00 是工作流试跑，不上传
+episodes/ep00-insight-learning/

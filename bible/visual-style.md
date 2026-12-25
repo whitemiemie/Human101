@@ -22,7 +22,7 @@
      - **Moss**：横向微弯 Bean-shape 豆子眼 + 下脸颊两点 `• •` 酒窝 + 毛绒球身、圆头孢子柄与小侧耳；
      - **NPC**：正居中（Y 轴 50%）极简黑点豆豆眼，光滑无特征素体（机制 NPC 头戴机制符号帽，如摇铃毛线帽）。
 2. **第二层：通用沙雕表情（反差喜剧语法）**
-   - 搞笑、吐槽、无语或震惊反差时，全员（含 NPC）切换到同一套手绘沙雕脸（参照 `asserts/characters/沙雕表情.HEIC`）：**横向眼白死鱼眼 + 凭空长出的 L 型高鼻梁 + 两侧八字法令纹**，五官纵向拉长占满脸部中轴（Y 轴 42%–80%）。
+   - 搞笑、吐槽、无语或震惊反差时，全员（含 NPC）切换到同一套手绘沙雕脸（参照 `asserts/characters/手稿原图/沙雕表情 Large.jpeg`）：**横向眼白死鱼眼 + 凭空长出的 L 型高鼻梁 + 两侧八字法令纹**，五官纵向拉长占满脸部中轴（Y 轴 42%–80%）。
    - 切换时主角保留各自脸部记号（Tato 简化为相连单线透明圆圈框住死鱼眼 + `||` 腮红；Tofu 保留 `//` 印第安纹；Moss 保留两点酒窝；NPC 无附加记号）。
 
 ## 色板（v4）
@@ -37,7 +37,7 @@
 | **Tato** 肤色 | `#E3C9A0`（泥土污渍 `#9C7A54`） |
 | **Tato** 土豆花 | 左花白色 `#FFFFFF`、右花紫色 `#9B7EDE`、花芯 `#F4D35E` |
 | **Tofu** 肤色 | `#FBF6EA`（纯平涂无暗部阴影，头顶缺口线 `#3B2F2F`） |
-| **Moss** 肤色 | 主体深绿 `#5E8C4A`、绒毛浅绿 `#8DB96A`（脱水干瘪时 `#A08A5A`） |
+| **Moss** 肤色 | 主体苔藓绿 `#74A857`、绒毛浅绿 `#8DB96A`（脱水干瘪时 `#A08A5A`） |
 | **腮红 / 印第安纹** | 柔和珊瑚粉 `#F29CA3`（或深棕线配淡粉底） |
 | **NPC** 素体肤色 | 低饱和浅暖灰米色 `#EAE6DF` |
 | 强调色（笑点符号、顿悟闪光） | `#FF7A6B` |
@@ -55,6 +55,19 @@
   - **最佳做法**：前一个镜头用日常资产演铺垫 → **咔嚓硬切到角色近景/特写（Close-up）**，直接挂该角色的「沙雕脸定稿图」生成 2～3 秒定格微动（比如死鱼眼眨一下、配一秒死寂或音效），喜剧节奏最炸，且 100% 不崩脸。
   - 若确实需要同一镜头内变脸，使用 Google Flow 的 **Frames to Video（首尾帧模式）**，首帧放日常图，尾帧放同构图沙雕图。
 - **常用笑点工具**：硬切反应特写、甩推到沙雕脸、1 秒无声停顿、漫画符号（汗滴、问号、土豆花打蔫）。
+
+### 长镜头 + 剪辑内切（v6 · 2026-12-25：解决「4 秒一切很断层」）
+
+> EP00 试跑反馈：每条 4 秒、每条都是新生成，刚熟悉一个场景就被切走，也没有运镜感。
+> 依据：现代电影的平均镜头长度本来就只有 3–4 秒，所以问题不在剪得快。断层感更可能来自：① 每一刀都换一条新生成的素材，线条、位置有细微差异，观众看得出；② 每条一样长，节奏像节拍器；③ 换地点太频繁；④ 剪点没有动机（不是跟着动作或视线切的）。研究与出处见 `framework/research-notes.md` 第 6 节。
+
+1. **一条 = 8 秒 = 一个完整小段落**：铺垫 → 动作/台词 → 反应。正片约 60 秒 ≈ **7–9 条**（比原来 12 条少，生成时间也省）。
+2. **同一条里切「近景」（剪辑内切）**：把同一条素材分割，后半段 punch-in 到 130–150% 对准说话或反应的角色。画面像素完全一样，所以零穿帮，却有多机位的感觉。这是首选的「换机位」手段；真要新机位（`A裁左 / A裁右 / OTS / B`）一场戏最多 1–2 次。
+3. **地点要待够**：一集最多 **2–3 个地点**，每个地点至少 **15 秒**（2 条以上）再离开；换地点才用胶水卡或横扫转场。
+4. **镜头时长要有长有短**：铺垫和静默 5–8 秒，吐槽、反应 1–2 秒。不要每刀都一样长。
+5. **剪点跟着动机走**：在动作中间切（拍肩、转头、东西掉下来的那一帧）、在视线转过去时切到被看的人。对白用 **J-cut**：下一句的声音提前 0.3–0.5 秒进，画面再切。
+6. **静态里也有「活」**：对白段整条慢推 `100% → 108–110%`，加上背景微动（风扇、云、叶子），画面就不会像幻灯片。
+7. **连续动作**：下一条的 Start Frame 用上一条满意素材的最后一帧（见 `framework/production-workflow.md` 阶段 4）。
 
 ### 后期运镜三件套（剪映关键帧，零生成成本）
 
@@ -108,21 +121,22 @@
 本地统一按以下结构归档（避免文件夹名里带 `/` 斜杠导致系统转义为 `:`）：
 
 1. **`asserts/characters/日常资产/`**（对应 Flow 的 `Characters` + `01-Normal-Cast` Collection）：
-   - `tato-normal.jpg`（**全剧画风总标尺**）、`tofu-normal.jpg`、`moss-normal.jpg`（注意须裁成单只！）、`npc-base.jpg`、`npc-bell.jpg`、`trio-lineup.jpg`（身高比例参考）。
+   - `tato-normal.jpg`（**全剧画风总标尺**）、`tofu-normal.jpg`、`moss-normal.jpg`（已是单只）、`npc-base.jpg`、`npc-bell.jpg`、`trio-lineup.jpg`（身高比例参考）。
 2. **`asserts/characters/反差与状态资产/`**（对应 Flow 的 `02-Meme-And-States` Collection）：
    - 单人可直接喂视频的资产：`tato-cry.jpg`、`tato-meme.jpg`、`tofu-meme.jpg`、`moss-meme.jpg`、`npc-meme.jpg`（及按需从 `tato-state.jpg` 裁出的单张沾泥图/土豆泥图）。
    - 多格设定总表（仅作参考，勿整张直接喂给单人视频）：`tato-state.jpg`、`tofu-expression.jpg`、`moss-expression.jpg`（四格原图）。
 3. **`asserts/characters/手稿原图/`**：收纳 8 张铅笔手绘原稿 `*.jpeg`。
-4. **`asserts/scene/`**（下一步生成，对应 Flow 的 `03-Scenes` Collection，采用**吉伊卡哇式 70% 留白极简南洋风**）：
-   - `street-shophouse.jpg`（中性岛商区骑楼街道）
-   - `kopitiam.jpg`（南洋茶室 Kopitiam）
-   - `tato-underground.jpg`（Tato 家的地下避暑小窝 · 三人主据点）
+4. **`asserts/scene/`**（已生成 8 张，对应 Flow 的 `03-Scenes` Collection，采用**吉伊卡哇式 70% 留白极简南洋风**）：
+   - `street-shophouse.jpeg`（中性岛商区骑楼街道）⚠️ 756×1344 待放大；天上画死了 EP00 的风筝
+   - `kopitiam.jpeg`（南洋茶室 Kopitiam）⚠️ 756×1344 待放大
+   - `tato-underground.jpeg`（Tato 家的地下避暑小窝 · 三人主据点）⚠️ 756×1344 待放大
+   - `sundry-shop.jpeg`（复古杂货铺 · 空中吊桶与扭蛋机）⚠️ 756×1344 待放大
    - `tato-house-exterior.jpg`（Tato 地上红砖红瓦屋 & 邻居 Moss 铁皮信箱）
    - `tofu-stilt-house.jpg`（Tofu 的马来高脚屋）
-   - `sundry-shop.jpg`（复古杂货铺 · 空中吊桶与扭蛋机）
    - `hotpot-onsen.jpg`（火锅族露天温水泡汤池）
    - `white-cliffs.jpg`（放空区白崖与检测点）
    - `asserts/scene/参考图/`：实景参考素材（仅用于提取 1～2 个灵魂特征，严禁直接照搬繁复线条）。
+   - **待做场景清单**（稻田 kampung、mamak、新村、长屋、水上屋等）统一记在 `bible/world.md` 第 4 节「待做场景」，生成后再加进这里。
 5. **固定音色绑定**：在 Flow 的 `Characters` 或 `Omni Flash → Ingredients → Voices` 里为 Tato、Moss、Tofu 绑定固定音色。
 6. **`asserts/characters/转身图/`**（待生成，过肩 / 侧身 / 背面镜头的前置资产，prompt 见 `prompts/google-flow.md` 第 6 节；从多格转身表裁成单张再用）：
    - Tato：`tato-3q-right.jpg`、`tato-side-right.jpg`、`tato-3q-left.jpg`、`tato-side-left.jpg`、`tato-back.jpg`（**朝左朝右分别生成，不可镜像**）
