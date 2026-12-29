@@ -4,6 +4,28 @@
 
 ---
 
+## 2026-12-28 · 定位问卷答完
+
+### 已定（你的决定）
+
+- 46 题已答完，整理成 `framework/中心思想总结.md`，第 5 节 4 件事全部同意，已同步到各文档：新铁律、70 : 30、冷开场、知识分层、有争议的概念不做、`My note` → `One more thing`。
+
+### 待处理（操作类，按 EP 需要的先后）
+
+- [x] EP01 前：`@moss` Character Info 重新贴进 Flow（12-29 完成）
+- [x] EP01 前：`tato-underground` 去影子 + 高清版（12-29 完成）
+- [x] EP02 前：`kopitiam` 出高清版
+- [x] EP03 前：`street-shophouse` 去风筝 + 出高清版（2026-12-29 定：去掉）
+- [x] EP04 前：`sundry-shop` 出高清版
+- [x] commit 前：6 张场景统一天空 / 云朵、去风筝、去影子（清单见 `prompts/google-flow.md` 第 3 节「母版统一修图」）
+- [ ] 开号前：查 handle
+
+### 待你决定
+
+- [ ] EP06 / EP17 / EP19 的替补概念（#12 / #2 / #32，已填进 `bible/series-plan.md`）
+
+---
+
 ## 2026-12-25 · 文档体检 + 流程升级
 
 ### 已定（你的决定）
@@ -37,9 +59,9 @@
 
 ### 待处理（操作类）
 
-- [ ] 把 `prompts/google-flow.md` 里新的 `@moss` Character Info 重新贴进 Flow（色号改了）
-- [ ] 4 张低分辨率母版重出 / 放大到 1530×2720：`tato-underground`、`kopitiam`、`street-shophouse`、`sundry-shop`
-- [ ] `street-shophouse.jpeg` 天上的风筝：去掉，或定为街景常驻元素
+- [x] 把 `prompts/google-flow.md` 里新的 `@moss` Character Info 重新贴进 Flow（色号改了）
+- [x] 低分辨率母版重出：全部完成（12-29）
+- [x] 风筝去留：去掉（12-29 完成）
 - [ ] 去各平台查 handle 能不能注册
 
 ### 待你决定

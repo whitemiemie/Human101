@@ -149,12 +149,12 @@
     - **中性岛脑洞**：Tofu 刚听完一个“椰子掉下来砸扁饭盒”的离奇故事，接下来一整天路过任何一棵只有 4 片叶子的极简树都抱头狂奔（Availability Heuristic 爆笑视觉化）。
     - **笔记弹药**：**关键区分**：*Heuristic* 本身是省力解题**策略**（含实用的 *Subgoals* 拆小目标、*Working Backward* 倒推），只是不保证对；*Confirmation Bias* 才是障碍。
 
-24. **[实用] Stereotype Threat（刻板印象威胁：越怕应验，越容易发挥失常）** — `PSY111 · L04`
+24. **[停用 · 有争议] Stereotype Threat（刻板印象威胁：越怕应验，越容易发挥失常）** — `PSY111 · L04`
     - **生活痛点 / 启发**：一旦上场前被提醒“你们这类人本来就不擅长这个”，焦虑会直接挤占工作记忆，让原本十拿九稳的实力真的掉线。
     - **中性岛脑洞**：跨族趣味活动前，旁人随口一句“豆腐族身体软，肯定端不稳大托盘吧”，结果平时端茶超稳的 Tofu 越想“千万别抖”手抖得像筛糠。
     - **笔记弹药**：`L04 Intelligence` 先天与后天章节；连接 `L01 / L06` Working Memory 占用机制。
 
-25. **[实用] Triarchic Intelligence：Analytical, Creative & Practical（三种聪明：不只会做题才叫聪明）** — `PSY111 · L04`
+25. **[停用 · 有争议] Triarchic Intelligence：Analytical, Creative & Practical（三种聪明：不只会做题才叫聪明）** — `PSY111 · L04`
     - **生活痛点 / 启发**：考试算题强只是 *Analytical*；想鬼点子救急是 *Creative*；懂人情世故把事情办妥是 *Practical*——别拿一把尺子否定自己的聪明。
     - **中性岛脑洞**：三人合力筹备火锅泡汤聚会，Tato 列清单算人数（Analytical），Moss 拿竹筒改造成自动添水装置（Creative），Tofu 靠串门聊天把各族邻居协调得服服帖帖（Practical）。
     - **笔记弹药**：Sternberg 三元智力理论；对比 Spearman *g factor*、Gardner 多元智能争议、以及实证最强的 **CHC 模型（Fluid vs Crystallized Intelligence）**。
@@ -173,7 +173,7 @@
     - **中性岛脑洞**：**乌托邦世界观核心集！** 某天有人提议给“义务造云挑水”贴小红花排榜单，结果大家为了凑贴纸挑半桶水就跑，原本开心的互助瞬间变味——最后撕掉榜单，找回纯粹的 SDT 快乐。
     - **笔记弹药**：Ryan & Deci (2000) SDT 三要素；**易混对比**：SDT（Autonomy / Competence / Relatedness）vs McClelland（nAch / nAff / nPow）。
 
-28. **[实用] Yerkes-Dodson Law（唤醒水平倒 U 曲线：为什么越想做好越搞砸？）** — `PSY111 · L05`
+28. **[停用 · 有争议] Yerkes-Dodson Law（唤醒水平倒 U 曲线：为什么越想做好越搞砸？）** — `PSY111 · L05`
     - **生活痛点 / 启发**：表现和兴奋/紧张度呈倒 U 形——干无聊简单活要嗨一点才不走神（*High-moderate*），做烧脑精细活反而要降降温、松弛下来（*Low-moderate*）。
     - **中性岛脑洞**：Tato 平时自己在家剪土豆花剪得超齐，一到全岛居民围观他剪彩带（唤醒过高），整个人绷成“薯片僵直态”咔嚓剪歪；反过来挑水太无聊时哼点轻快歌效率翻倍。
     - **笔记弹药**：Arousal Theory vs Drive-Reduction Theory（只有 Arousal 能解释为什么人太无聊会主动找刺激）；底层神经补充：Sympathetic nervous system 唤醒。
@@ -203,7 +203,7 @@
     - **中性岛脑洞**：Tato 第一次去 Tofu 的高脚屋高处修屋瓦，心跳砰砰直响以为自己恐高快晕了；Tofu 指着远处超美海景欢呼，Tato 突然发现这份心跳其实是“站在高处吹海风好刺激”！
     - **笔记弹药**：六大情绪理论顺序之争（Common sense vs *James-Lange* vs *Cannon-Bard* vs *Schachter-Singer* vs *Lazarus*）；底层神经补充：Amygdala *Low road* vs *High road*。
 
-34. **[现象] Facial Feedback Hypothesis（面部反馈假说：强行摆出笑脸真的会变开心一点？）** — `PSY111 · L05`
+34. **[停用 · 有争议] Facial Feedback Hypothesis（面部反馈假说：强行摆出笑脸真的会变开心一点？）** — `PSY111 · L05`
     - **生活痛点 / 启发**：不只是开心了才会笑，脸部肌肉做出的表情也会反过来给大脑发信号，悄悄放大对应的情绪！
     - **中性岛脑洞**：Tato 闷闷不乐，Tofu 拿一根吸管让 Tato **横着用牙齿咬住**（被迫露出咧嘴笑肌），再看 Moss 滑稽杂耍——硬切沙雕咧嘴脸，Tato 真的忍不住噗嗤笑出声！
     - **笔记弹药**：Strack, Martin & Stepper (1988) “牙齿咬笔 vs 嘴唇含笔看漫画”实验（简介 Further Discussion 可补充近年大规模重复实验 Replication Debate）。

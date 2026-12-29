@@ -1,7 +1,7 @@
 # 单集模板（Episode Template · v4 · 2026-12-25）
 
-> 定位：在读心理学学生的原创动画 IP——**故事娱乐与知识价值 50/50**。
-> 叙事法则：**单集秒懂（1 句胶水卡交代现状 + 1 个概念）+ 长线追剧（3–4 集大事件 + Callback）**。
+> 定位：在读心理学学生的原创动画 IP——**故事 : 知识 = 70 : 30，先笑后暖**。
+> 叙事法则：**单集秒懂（1 句胶水卡交代现状 + 1 个概念）+ 独立日常（可有 3–4 集小篇章 + Callback，不设大主线）**。
 > 时长目标：**正片约 60 秒**（不含片头、片尾科普）；整集约 1.5 分钟。每集制作 **4–5 小时**。
 
 ---
@@ -28,7 +28,7 @@ episodes/epXX-<concept-slug>/
 
 | 段落 | 时长 | 固定模板规范 |
 |---|---|---|
-| **蜡笔小新式片头** | 3–4 秒 | 资产：`asserts/cards/intro-bg-notext.mp4` + `asserts/music/intro-jingle.mp3`<br>视觉：手绘框居中偏上安全区，顶部 `Human 101 · EPXX`，中间概念名，底部**现象级 Hook**（主题优先，戳中现代人痛点/好奇心，不写模糊剧情概括）；每集可加 1 个小彩蛋元素。<br>声音：固定轻快前奏 + 角色齐声念课题与 Hook → 小转场进正片。<br>**待测试：冷开场**——先放 1–2 秒正片里最好笑/最有悬念的画面并叠上 Hook 字，再进片头。理由和数据见 `framework/research-notes.md` 第 1 节；可用 IG Trial Reels 做 A/B。 |
+| **蜡笔小新式片头** | 3–4 秒 | 资产：`asserts/cards/intro-bg-notext.mp4` + `asserts/music/intro-jingle.mp3`<br>视觉：手绘框居中偏上安全区，顶部 `Human 101 · EPXX`，中间概念名，底部**现象级 Hook**（主题优先，戳中现代人痛点/好奇心，不写模糊剧情概括）；每集可加 1 个小彩蛋元素。<br>声音：固定轻快前奏 + 角色齐声念课题与 Hook → 小转场进正片。<br>**冷开场（2026-12-28 定）**：先放 1–2 秒正片里最好笑/最有悬念的画面，第一秒就压上情境大字，再进片头。理由和数据见 `framework/research-notes.md` 第 1 节；可用 IG Trial Reels 做 A/B。 |
 | **正片剧场 + 胶水卡** | **约 60 秒** | **7–9 条 8 秒长镜头**（每条 = 铺垫 → 动作/台词 → 反应），剪辑时在同一条里 punch-in 切近景。一集最多 2–3 个地点，每个地点至少 15 秒。英文台词 ≤ 8 词/句，每条 ≤ 1 人开口。<br>**胶水镜头（Glue Cards）**：用 `asserts/cards/glue-note-card.jpg`，手绘框居中（避开底部 25% 安全区），单张 **≤ 10 英文词 / 12 中文字**，停留 **1.5–2 秒**，配轻“啵/翻纸”音效；只在换地点或跳时间时用。<br>**知识便利贴**：正片里出现 1 次，停留至少 3 秒。<br>**铺底音乐**：统一铺 `asserts/music/bgm-daily.mp3`（喜剧死寂帧切断）。<br>**镜头语言**：规则见 `bible/visual-style.md`「长镜头 + 剪辑内切」和「后期运镜三件套」。 |
 | **固定退场转场** | 0.5 秒 | 经典动画 **圆形虹膜收缩（Iris Out）** 收掉正片，切入片尾。 |
 | **片尾主题曲 + 5 页文字** | 25–35 秒 | 资产：`asserts/cards/outro-bg-notext.mp4` + `asserts/music/outro-theme.mp3`（后段可循环尾奏，随时可切加 1s Fade Out）。<br>按留人顺序依次翻页展示 5 段极简文字（详见第 3 节）。 |
@@ -48,10 +48,12 @@ episodes/epXX-<concept-slug>/
 1. **生活运用 / 为什么关你事（How to use it）**：前 3 秒先留住人（可立刻带走的生活启发）。
 2. **故事里 + 生活里（In the story & In real life）**：接上刚看完的剧情 + 1 个常见日常共鸣。
 3. **概念定义（What it is）**：1 句话精准定义本集概念。
-4. **我的笔记（My note）**：1–2 句心理学学生视角的真实思考 / 曾经的理解误区。
+4. **再补一点（One more thing）**：1–2 句信息补充，如常见误解或易混点。不放个人经历和个人信息。
 5. **相关主题（Related topic）+ 导流**：放最后当彩蛋与下集钩子（如 `Compare with: Latent Learning`）+ `Full notes → link in bio · EPXX`。
 
-> 若本集概念**有争议 / 复现不稳**（如面部反馈、刻板印象威胁），片头加小标签 `contested as of <日期>, see caption`，并在 caption 的 Further Discussion 写清楚。
+> 有争议 / 复现不稳的概念（如面部反馈、刻板印象威胁）**不做**，选题时就换掉。
+>
+> 每层只做一件事：正片演出来 + 贴卡 name it；片尾 5 页补全信息；caption 抛讨论问题 + 参考文献；网站放完整笔记。
 
 ---
 
@@ -64,15 +66,8 @@ Human 101: [Concept Name] 之 [一句戳中痛点/好奇心的 Hook]
 
 📖 Full study notes (EPXX): [你的笔记网站链接 / link in bio]
 
-📝 Episode Summary（片尾 5 点文字回顾）
-• How to use it: ...
-• In the story & real life: ...
-• Definition: ...
-• My note: ...
-• Related topic: ...
+💬 [一个能引发转发和讨论的问题，如 Who in your group is the Tofu?]
 
-🔬 Further Discussion & References（延伸学术讨论、争议点、底层生物/神经补充与文献）
-[补充正片没展开的争议点或延伸研究，如 Epstein et al. (1984)]
 References:
 - Author, A. (Year). Title. Journal/Book.
 
@@ -97,7 +92,7 @@ References:
 | 复盘（5 分钟，只记 3 件事） | 5 | |
 | **合计** | **265（≈ 4.4 小时）** | |
 
-> 每 3–4 集另有一次「篇章策划」（约 60 分钟），摊到每集约 15–20 分钟，所以周预算按 4.5–5 小时算。时间不够的那一周，做「单场景日常小品集」（见 `bible/series-plan.md`）。
+> 每 3–4 集另有一次「篇章策划」（约 60 分钟），摊到每集约 15–20 分钟，所以周预算按 4.5–5 小时算。时间不够的那一周，就晚一点发，不降低画质；「单场景日常小品集」（见 `bible/series-plan.md`）是可选项。
 
 ---
 

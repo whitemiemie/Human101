@@ -58,7 +58,7 @@ Rounded medium-thick #3B2F2F outlines, 100% flat solid fills, ZERO shading, ZERO
 
 1. **开号前先存好 EP01–03 + Meet the trio**，再加 1 集备用，这样某一周赶不出来也不会断更。
 2. 第一周：EP01、EP02、EP03 分三天发（比如周一、三、五），让点进主页的人有东西可以连着看。
-3. 之后每周固定一天发 1 集；做不完正片的那一周，发「日常小品集」（见 `bible/series-plan.md` 🔁）。
+3. 之后每周固定一天发 1 集；做不完就晚一点发，不降低画质；「日常小品集」（见 `bible/series-plan.md` 🔁）是可选项。
 4. 每次发布：
    - **打开 AI 生成内容标签**（TikTok 的 AI-generated content 开关；IG 的 AI 标签）。画面是 Google Flow 生成的，主动标注和你「不说错话」的原则一致，也避免被平台判定违规。
    - caption 从 `02_后期与发布.md` 复制；hashtag 3–5 个就够。

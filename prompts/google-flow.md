@@ -128,7 +128,7 @@ Project Style, Perspective & World Rules (Human 101):
    - Overlap & Spatial Continuity: Respect foreground/midground occlusion and NEVER teleport props or vehicles across the street/room between consecutive shots of the same scene.
    - Atmospheric Perspective: Create depth using slightly lower-contrast, softer-pastel distant backgrounds—NEVER blurry out-of-focus bokeh.
    - Motion Parallax: Keep static camera by default; keep background clouds and props virtually static over brief 4-second beats.
-3. Living Background Motion & Consistency: Keep the attached background layout faithful without redesigning furniture (always use Image → Start Frame for key shots). Always add 1-2 subtle ambient background motions so scenes feel alive (e.g., spinning ceiling/standing fan, rising hot coffee steam, gently swaying banana leaves or kite).
+3. Living Background Motion & Consistency: Keep the attached background layout faithful without redesigning furniture (always use Image → Start Frame for key shots). Always add 1-2 subtle ambient background motions so scenes feel alive (e.g., spinning ceiling/standing fan, rising hot coffee steam, gently swaying banana leaves).
 4. Character Face & Audio Rule: Normal mode has NO noses and compact features (Tato's opaque white glasses hide its eyes normally unless intense emotion). Only use deadpan L-shaped nose gag faces when explicitly attaching a *-meme asset. Max 1 speaking character per clip; clean dry dialogue audio only (no background music, no footsteps); no subtitles or on-screen text.
 5. World Setting: Sunny, peaceful, moneyless Malaysian/Southeast Asian utopian island ("Neutral Island") with shophouses, kopitiam, sundry shops, stilt houses, and cozy underground burrows.
 6. Camera, Axis & Facing Continuity: Generate every clip with a static camera (no zoom, no pan; push-ins are added later in editing). Within one scene keep each character on the same side of the frame across consecutive shots (180-degree rule) and keep their looking direction consistent. Close-ups reuse the same background as the scene's master wide shot. Tato's white flower grows on its own right side: front view = white on the viewer's left; facing screen-right = white flower in front; facing screen-left = purple flower in front; back view = purple on the viewer's left, white on the viewer's right. Never mirror Tato.
@@ -138,15 +138,48 @@ Project Style, Perspective & World Rules (Human 101):
 
 ## 3. 场景库：「中性岛」吉伊卡哇极简南洋空场景（8 张已生成 + 新场景模板）
 
-> **当前状态（2026-12-25 核对）**：下面 8 张都已生成并存在 `asserts/scene/`。待处理：
-> - **4 张分辨率偏低**：`tato-underground.jpeg`、`kopitiam.jpeg`、`street-shophouse.jpeg`、`sundry-shop.jpeg` 只有 756×1344（其余 4 张是 1530×2720）。裁切机位和后期推镜都要放大，开拍下一集前先用 Flow 重出 / 放大到 1530×2720。
-> - **`street-shophouse.jpeg` 天上画死了一只风筝**（EP00 试跑道具）和一只睡猫：用 Edit 去掉风筝，或正式定为街景常驻元素。
+> **当前状态（2026-12-29 核对）**：下面 8 张都已生成并存在 `asserts/scene/`：
+> - 2026-12-29：8 张母版全部是 1530×2720，天空、云朵、影子已统一，风筝已去掉。
 > - 新场景清单（稻田 kampung、mamak、新村、长屋等）见 `bible/world.md` 第 4 节「待做场景」，用本节末尾的「新场景万能模板」生成。
 
 > **⚠️ 极简提取铁律（把复杂南洋实景翻译成吉伊卡哇式极简 2D）**：
 > 1. **永远只挂 `日常资产/tato-normal.jpg` 当画风参考图**，**不要直接把 `asserts/scene/参考图/` 里的复杂实景照片喂进生图**（否则 AI 会把密密麻麻的花砖、电线、货架、木雕全部画进去，瞬间毁掉极简感）。
 > 2. **70% 大面积纯色留白 + 每张图只保留 1～2 个最具大马灵魂的标志符号**：懂马来西亚的人一眼会心一笑，不懂的人只觉得清爽可爱不突兀。
 > 3. **100% 纯平涂零阴影 + 无任何文字招牌**，画幅统一选 **9:16 竖屏**，跑完存到本地 `asserts/scene/` 并放进 Flow 的 `03-Scenes` Collection。
+
+### 母版统一修图（2026-12-29 · 在 Flow 打开该图 → 编辑 → 贴 prompt → 下载 2K）
+
+> 标准见 `bible/visual-style.md`「天空与云朵统一标准」。`tato-underground` 已修好；`white-cliffs` 是云朵标准图，不用改。
+
+- [x] `tato-house-exterior.jpg`（EP01）
+```text
+Edit this exact image. Remove the kite and its string completely. Make the whole sky one flat solid light blue (#9FD2F3) with no gradient. Keep the sun and both clouds unchanged. Remove all cast shadows and shading on the house, roof, flower pots, mailbox and grass. Keep everything else exactly the same: composition, objects, positions, colors and outlines. 100% flat 2D fills, no gradients, no shadows, no new objects, no text.
+```
+
+- [x] `kopitiam.jpeg`（EP02）
+```text
+Edit this exact image. Remove all cast shadows and shading under the tables, stools, chairs, counter, sign and ceiling fan, and on the walls. Replace them with the flat solid color of the surface. Keep the WELCOME lettering exactly as it is. Keep everything else exactly the same: composition, objects, positions, colors and outlines. 100% flat 2D fills, no gradients, no shadows, no new objects, no text.
+```
+
+- [x] `street-shophouse.jpeg`（EP03）
+```text
+Edit this exact image. Remove the kite and its string completely. Make the whole sky one flat solid light blue (#9FD2F3) with no gradient. Keep the sun, both clouds, the scooter and the sleeping cat unchanged. Remove all cast shadows and shading under the arches, on the walls and on the pavement. Keep everything else exactly the same: composition, objects, positions, colors and outlines. 100% flat 2D fills, no gradients, no shadows, no new objects, no text.
+```
+
+- [x] `sundry-shop.jpeg`（EP04）
+```text
+Edit this exact image. Make the whole sky one flat solid light blue (#9FD2F3) with no gradient. Redraw both clouds in the same places: pure flat white with a complete dark-brown outline (#3B2F2F) around the entire edge including the bottom, plus one small curved line inside. Remove all cast shadows and shading under the awning, inside the shop, and under the gumball machines, toy car, crate and plant pots. Keep everything else exactly the same: composition, objects, positions, colors and outlines. 100% flat 2D fills, no gradients, no shadows, no new objects, no text.
+```
+
+- [x] `hotpot-onsen.jpg`（EP07）
+```text
+Edit this exact image. Make the whole sky one flat solid light blue (#9FD2F3) with no gradient. Redraw both clouds in the same places: pure flat white with a complete dark-brown outline (#3B2F2F) around the entire edge including the bottom, plus one small curved line inside. Keep the small steam puffs. Remove the white shine marks on the water and all cast shadows and shading on the pool, rocks, fence, leaves, stool, bucket and ground. Keep everything else exactly the same: composition, objects, positions, colors and outlines. 100% flat 2D fills, no gradients, no shadows, no new objects, no text.
+```
+
+- [x] `tofu-stilt-house.jpg`（用到时）
+```text
+Edit this exact image. Remove the kite and its string completely. Make the whole sky one flat solid light blue (#9FD2F3) with no gradient. Remove the pale band below the clouds. Redraw both clouds in the same places: pure flat white with a complete dark-brown outline (#3B2F2F) around the entire edge including the bottom, plus one small curved line inside. Keep the sun unchanged. Remove all cast shadows and shading on the house and on the sand under it. Keep everything else exactly the same: composition, objects, positions, colors and outlines. 100% flat 2D fills, no gradients, no shadows, no new objects, no text.
+```
 
 ### 场景 1：中性岛商区骑楼街道（`street-shophouse.jpg` · 核心外景）
 
@@ -156,7 +189,7 @@ Project Style, Perspective & World Rules (Human 101):
 ```text
 Use the attached image ONLY as the exact 2D line-art and 100% flat solid coloring style reference (same medium-thick rounded #3B2F2F dark-brown outlines, completely flat solid pastel fills, ZERO shading, ZERO gradients, ZERO 3D lighting) — do NOT include the character anywhere in this image.
 
-Empty background scene only, NO characters, vertical 9:16 aspect ratio, ultra-minimalist Chiikawa-style cozy picture-book layout with 70% clean open breathing space. A sunny quiet Southeast Asian Malaysian shophouse street on a peaceful island: two simple rounded pastel-mint and cream shophouse arches along the back with clean flat pastel-blue wooden shutters, one tiny cute simplified scooter parked beside a pillar, and a minimalist tropical banana plant with only 4 big flat green leaves on the side. Wide clean flat light-grey pavement in the lower foreground leaving plenty of empty room for characters to walk, and a cheerful bright sunny tropical sky (#9AD0F5) filling the upper third with big fluffy hand-drawn flat white cumulus clouds (soft rounded dark-brown outlines), a small warm-yellow sun peeking behind a cloud, and a tiny colorful diamond kite floating in the breeze. Extremely simple rounded shapes, zero clutter, zero electric wires, zero wall textures, absolutely no text, no letters, no signs.
+Empty background scene only, NO characters, vertical 9:16 aspect ratio, ultra-minimalist Chiikawa-style cozy picture-book layout with 70% clean open breathing space. A sunny quiet Southeast Asian Malaysian shophouse street on a peaceful island: two simple rounded pastel-mint and cream shophouse arches along the back with clean flat pastel-blue wooden shutters, one tiny cute simplified scooter parked beside a pillar, and a minimalist tropical banana plant with only 4 big flat green leaves on the side. Wide clean flat light-grey pavement in the lower foreground leaving plenty of empty room for characters to walk, and a cheerful bright sunny tropical sky (#9AD0F5) filling the upper third with big fluffy hand-drawn flat white cumulus clouds (soft rounded dark-brown outlines) and a small warm-yellow sun peeking behind a cloud. Extremely simple rounded shapes, zero clutter, zero electric wires, zero wall textures, absolutely no text, no letters, no signs.
 ```
 
 ### 场景 2：南洋传统茶室 Kopitiam（`kopitiam.jpg` · 日常高频据点）
@@ -213,7 +246,7 @@ Empty background scene only, NO characters, vertical 9:16 aspect ratio, ultra-mi
 ```text
 Use the attached image ONLY as the exact 2D line-art and 100% flat solid coloring style reference (same medium-thick rounded #3B2F2F dark-brown outlines, completely flat solid pastel fills, ZERO shading, ZERO gradients, ZERO 3D lighting) — do NOT include the character anywhere in this image.
 
-Empty background scene only, NO characters, vertical 9:16 aspect ratio, ultra-minimalist Chiikawa-style cozy exterior with 70% clean open breathing space. A cute simplified traditional Malaysian wooden stilt house (kampung house): a warm flat light-brown wooden house elevated on four clean straight wooden stilts, topped with a simple flat terracotta-red pitched roof, and a charming symmetrical curved white-step front staircase leading up to a small porch. Flanked by just 3 or 4 big flat green tropical banana leaves on the sides, with wide open flat sandy-cream yard space in the lower foreground and a vibrant cheerful tropical sky (#9AD0F5) in the upper third filled with big puffy hand-drawn flat white cumulus clouds and a tiny colorful kite drifting in the breezy sky. Ultra-clean rounded shapes, zero intricate carvings, zero clutter, no text.
+Empty background scene only, NO characters, vertical 9:16 aspect ratio, ultra-minimalist Chiikawa-style cozy exterior with 70% clean open breathing space. A cute simplified traditional Malaysian wooden stilt house (kampung house): a warm flat light-brown wooden house elevated on four clean straight wooden stilts, topped with a simple flat terracotta-red pitched roof, and a charming symmetrical curved white-step front staircase leading up to a small porch. Flanked by just 3 or 4 big flat green tropical banana leaves on the sides, with wide open flat sandy-cream yard space in the lower foreground and a vibrant cheerful tropical sky (#9AD0F5) in the upper third filled with big puffy hand-drawn flat white cumulus clouds. Ultra-clean rounded shapes, zero intricate carvings, zero clutter, no text.
 ```
 
 ### 场景 6：复古杂货铺门口（`sundry-shop.jpg` · 商区打卡点）

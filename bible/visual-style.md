@@ -126,11 +126,13 @@
    - 单人可直接喂视频的资产：`tato-cry.jpg`、`tato-meme.jpg`、`tofu-meme.jpg`、`moss-meme.jpg`、`npc-meme.jpg`（及按需从 `tato-state.jpg` 裁出的单张沾泥图/土豆泥图）。
    - 多格设定总表（仅作参考，勿整张直接喂给单人视频）：`tato-state.jpg`、`tofu-expression.jpg`、`moss-expression.jpg`（四格原图）。
 3. **`asserts/characters/手稿原图/`**：收纳 8 张铅笔手绘原稿 `*.jpeg`。
+> **天空与云朵统一标准（2026-12-29，以 `white-cliffs.jpg` 为准）**：天空整片纯色 `#9FD2F3`，无渐变；云朵纯白，**整圈都有深棕 `#3B2F2F` 描边**（云底也要），里面只画 1 组小弧线；不画风筝。剧情需要风筝时，只加在那一集的起帧图里。
+
 4. **`asserts/scene/`**（已生成 8 张，对应 Flow 的 `03-Scenes` Collection，采用**吉伊卡哇式 70% 留白极简南洋风**）：
-   - `street-shophouse.jpeg`（中性岛商区骑楼街道）⚠️ 756×1344 待放大；天上画死了 EP00 的风筝
-   - `kopitiam.jpeg`（南洋茶室 Kopitiam）⚠️ 756×1344 待放大
-   - `tato-underground.jpeg`（Tato 家的地下避暑小窝 · 三人主据点）⚠️ 756×1344 待放大
-   - `sundry-shop.jpeg`（复古杂货铺 · 空中吊桶与扭蛋机）⚠️ 756×1344 待放大
+   - `street-shophouse.jpeg`（中性岛商区骑楼街道）✅ 2026-12-29 已修
+   - `kopitiam.jpeg`（南洋茶室 Kopitiam）✅ 2026-12-29 已修
+   - `tato-underground.jpeg`（Tato 家的地下避暑小窝 · 三人主据点）✅ 1530×2720，已去影子（2026-12-29）
+   - `sundry-shop.jpeg`（复古杂货铺 · 空中吊桶与扭蛋机）✅ 2026-12-29 已修
    - `tato-house-exterior.jpg`（Tato 地上红砖红瓦屋 & 邻居 Moss 铁皮信箱）
    - `tofu-stilt-house.jpg`（Tofu 的马来高脚屋）
    - `hotpot-onsen.jpg`（火锅族露天温水泡汤池）
